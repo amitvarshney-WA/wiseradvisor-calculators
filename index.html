@@ -1,0 +1,312 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Free Retirement Calculators &amp; Savings Tools | WiserAdvisor</title><meta name="description" content="Find out how much you need to retire, how long your savings may last and what to save each month. Free calculators with clear, plain answers."/><meta name="robots" content="noindex,nofollow"/><link rel="canonical" href="https://www.wiseradvisor.com/retirement-calculator/"/><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.wiseradvisor.com/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://www.wiseradvisor.com/retirement-calculator/"}]}</script><meta name="claude:search" content="Design prototype of the WiserAdvisor calculator hub: a page listing 13 retirement and savings calculators in four groups, with three featured. Yellow banner, pale cards, common questions and an advisor panel."><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"><style>*{box-sizing:border-box}body{margin:0;background:#fff;font:400 16px/26px aktiv-grotesk,Inter,"Helvetica Neue",Arial,sans-serif}.x{max-width:1236px;margin:auto;padding:0 18px}.skip{position:absolute;left:-999px}.skip:focus{left:18px;top:8px;background:#fff;padding:10px 16px;z-index:9;color:#1B41CA}
+:focus-visible{outline:2px solid #1B41CA;outline-offset:2px}
+.hd{border-bottom:1px solid #D0D5DD}.hd .x{display:flex;align-items:center;justify-content:space-between;height:77px}.hd svg{height:27px;width:194px;display:block}.hd ul{margin:0;padding:0;list-style:none}.hd a{color:#101828;font-size:14px;font-weight:600;text-decoration:none}.hd nav.d{display:none}.hd details summary{list-style:none;min-width:44px;min-height:44px;display:grid;place-items:center;color:#1B41CA;font-size:14px;font-weight:600;cursor:pointer}.hd details summary::-webkit-details-marker{display:none}.hd details ul{position:absolute;left:0;right:0;top:78px;background:#fff;border-bottom:1px solid #D0D5DD;padding:8px 18px;z-index:5}.hd details a{display:flex;align-items:center;min-height:44px}
+.zip{background:#1E39AF;padding:32px 0}.zip form{display:flex;gap:8px;justify-content:center;align-items:end;flex-wrap:wrap}.zip label{color:#fff;font-size:14px;line-height:21px;font-weight:500}.zip input{display:block;margin-top:4px;width:195px;height:46px;border:1px solid #667085;border-radius:6px;padding:10px 12px;font:inherit}.zip button{height:46px;border:0;border-radius:6px;background:#FAD700;color:#1D2939;font:inherit;padding:0 20px}.zip :focus-visible{outline-color:#fff}
+.ft{background:#172254;color:#fff;padding:48px 0;text-align:center;font-size:14px;line-height:24px}.ft ul{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 28px;margin:0 0 20px;padding:0;list-style:none}.ft a{color:#fff;text-decoration:none;font-weight:500;display:inline-flex;align-items:center;min-height:44px}.ft p{margin:0 0 20px}.ft :focus-visible{outline-color:#fff}.so{display:flex;gap:12px;justify-content:center}.so a{width:44px;border:1px solid #EAECF0;border-radius:4px;justify-content:center}.so svg{width:22px;height:22px}
+@media(min-width:1024px){.hd details{display:none}.hd nav.d{display:block}.hd nav.d ul{display:flex;gap:26px}.hd nav.d li:nth-child(2) a{color:#1B41CA;border-bottom:3px solid #FAD700;padding-bottom:4px}}/* calculator-hub/final/handoff/components/CalculatorHub/CalculatorHub.module.css */
+.CalculatorHub_hub {
+  max-width: 1236px;
+  margin: 0 auto;
+  padding: 0 18px 40px;
+  color: #475467;
+  font:
+    400 16px/26px aktiv-grotesk,
+    Inter,
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+}
+.CalculatorHub_hub h1,
+.CalculatorHub_hub h2,
+.CalculatorHub_hub h3,
+.CalculatorHub_hub p,
+.CalculatorHub_hub ul,
+.CalculatorHub_hub ol {
+  margin: 0;
+  padding: 0;
+}
+.CalculatorHub_hub li {
+  list-style: none;
+}
+.CalculatorHub_hub a {
+  color: #1B41CA;
+}
+.CalculatorHub_hub a:focus-visible,
+.CalculatorHub_hub summary:focus-visible {
+  outline: 2px solid #1B41CA;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+.CalculatorHub_hub section {
+  margin-top: 40px;
+}
+.CalculatorHub_hub [id] {
+  scroll-margin-top: 24px;
+}
+.CalculatorHub_crumbs {
+  padding: 2px 0;
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 500;
+}
+.CalculatorHub_crumbs ol {
+  display: flex;
+  gap: 8px;
+}
+.CalculatorHub_crumbs li + li::before {
+  content: "\203a";
+  margin-right: 8px;
+}
+.CalculatorHub_crumbs li {
+  display: flex;
+  align-items: center;
+  min-height: 32px;
+}
+.CalculatorHub_crumbs a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  color: #255AEB;
+  text-decoration: none;
+}
+.CalculatorHub_banner {
+  background: #FAD700;
+  border-radius: 16px;
+  padding: 20px 16px 12px;
+  color: #1D2939;
+}
+.CalculatorHub_banner h1 {
+  font-size: 34px;
+  line-height: 40px;
+  font-weight: 500;
+  letter-spacing: -.5px;
+  color: #1D2939;
+}
+.CalculatorHub_hub .CalculatorHub_banner p {
+  margin-top: 8px;
+}
+.CalculatorHub_hub .CalculatorHub_banner ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 16px;
+  margin-top: 8px;
+}
+.CalculatorHub_banner a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+}
+.CalculatorHub_title {
+  font-size: 28px;
+  line-height: 34px;
+  font-weight: 500;
+  letter-spacing: -.5px;
+  color: #111827;
+  border-left: 4px solid #FAD700;
+}
+.CalculatorHub_hub .CalculatorHub_title {
+  padding-left: 10px;
+}
+.CalculatorHub_hub .CalculatorHub_intro {
+  margin-top: 8px;
+}
+.CalculatorHub_grid {
+  display: grid;
+  gap: 12px;
+}
+.CalculatorHub_hub .CalculatorHub_grid {
+  margin-top: 16px;
+}
+.CalculatorHub_card,
+.CalculatorHub_featured {
+  position: relative;
+  background: #F9FAFB;
+  border: 1px solid #D0D5DD;
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+.CalculatorHub_featured {
+  background: #EFF5FF;
+}
+.CalculatorHub_photo {
+  display: none;
+}
+.CalculatorHub_cardTitle {
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 600;
+}
+.CalculatorHub_cardTitle a {
+  text-decoration: none;
+}
+.CalculatorHub_cardTitle a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 8px;
+}
+.CalculatorHub_card:hover,
+.CalculatorHub_featured:hover {
+  border-color: #1B41CA;
+}
+.CalculatorHub_card:hover a,
+.CalculatorHub_featured:hover a {
+  text-decoration: underline;
+}
+.CalculatorHub_hub .CalculatorHub_cardTitle a:focus-visible {
+  outline: 0;
+}
+.CalculatorHub_cardTitle a:focus-visible::after {
+  outline: 2px solid #1B41CA;
+  outline-offset: 2px;
+}
+.CalculatorHub_advisor {
+  display: grid;
+  gap: 16px;
+  border: 4px solid #FAD700;
+  border-radius: 16px;
+  padding: 20px;
+}
+.CalculatorHub_advisor h2 {
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 600;
+  color: #1D2939;
+}
+.CalculatorHub_hub .CalculatorHub_advisor p {
+  margin-top: 8px;
+}
+.CalculatorHub_hub .CalculatorHub_button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 10px 24px;
+  border-radius: 6px;
+  background: #FAD700;
+  color: #1D2939;
+  text-decoration: none;
+}
+.CalculatorHub_faqs {
+  display: grid;
+  gap: 12px;
+  margin-top: 16px;
+}
+.CalculatorHub_faqs details {
+  background: #F9FAFB;
+  border-radius: 16px;
+  padding: 0 16px;
+}
+.CalculatorHub_faqs summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  min-height: 56px;
+  cursor: pointer;
+  list-style: none;
+}
+.CalculatorHub_faqs summary::-webkit-details-marker {
+  display: none;
+}
+.CalculatorHub_faqs summary::after {
+  content: "+";
+  color: #1B41CA;
+  font-size: 26px;
+  line-height: 1;
+}
+.CalculatorHub_faqs details[open] summary::after {
+  content: "\2212";
+}
+.CalculatorHub_faqs h3 {
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 600;
+  color: #1D2939;
+}
+.CalculatorHub_hub .CalculatorHub_faqs p {
+  max-width: 72ch;
+  padding-bottom: 16px;
+}
+.CalculatorHub_reading li {
+  border-bottom: 1px solid #D0D5DD;
+}
+.CalculatorHub_reading a {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+}
+.CalculatorHub_hub .CalculatorHub_note {
+  margin-top: 24px;
+  font-size: 14px;
+  line-height: 21px;
+}
+@media (min-width: 640px) {
+  .CalculatorHub_grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+  .CalculatorHub_hub .CalculatorHub_banner ul {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 28px;
+  }
+}
+@media (min-width: 1024px) {
+  .CalculatorHub_hub {
+    padding-bottom: 56px;
+  }
+  .CalculatorHub_hub section {
+    margin-top: 56px;
+  }
+  .CalculatorHub_crumbs {
+    padding: 6px 0;
+  }
+  .CalculatorHub_banner {
+    padding: 32px 32px 20px;
+  }
+  .CalculatorHub_banner h1 {
+    font-size: 48px;
+    line-height: 54px;
+  }
+  .CalculatorHub_title {
+    font-size: 39px;
+    line-height: 48px;
+  }
+  .CalculatorHub_grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .CalculatorHub_pairs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .CalculatorHub_card,
+  .CalculatorHub_featured {
+    padding: 24px;
+  }
+  .CalculatorHub_photo {
+    display: block;
+    width: calc(100% + 48px);
+    max-width: none;
+    height: 180px;
+    object-fit: cover;
+    margin: -24px -24px 20px;
+    border-radius: 7px 7px 0 0;
+  }
+  .CalculatorHub_cardTitle {
+    font-size: 20px;
+    line-height: 30px;
+  }
+  .CalculatorHub_cardTitle + p {
+    margin-top: 4px;
+  }
+  .CalculatorHub_advisor {
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    padding: 24px;
+  }
+}
+</style></head><body><a class="skip" href="#main">Skip to main content</a><header class="hd"><div class="x"><a href="https://www.wiseradvisor.com/"><svg xmlns="http://www.w3.org/2000/svg" id="logo_svg__Layer_1" viewBox="0 0 2500 348.33" role="img" aria-label="WiserAdvisor home"><defs><style>.logo_svg__cls-1{fill:#1b41ca}.logo_svg__cls-2{fill:#3b7af6}</style></defs><path d="M1218.04 0h-92.4v5.54c10.01 1.08 17.4 5.54 23.56 13.85 9.86 13.38 11.24 31.07 6.16 46.92l-95.94 276.44h65.3v-5.54c-15.56-3.08-24.18-12.15-26.18-27.54v-.15c-1.85-14.31 2.16-34.15 11.39-59.99l3.7-10.15h111.03l33.57 103.07 69.14.31zm-98.4 222.29 25.41-70.61 26.8-73.99 47.12 144.6h-99.32Z" class="logo_svg__cls-1"></path><path d="M459.41 342.78V145.05c0-29.57-7.85-37.88-23.57-43.42v-5.55h88.23v246.7H459.4ZM543.88 342.78v-73.92h5.55c19.4 38.35 38.8 61.9 75.3 61.9 23.57 0 42.5-6.92 42.5-29.57s-15.7-32.8-48.05-49.88l-18.02-9.7c-19.87-10.63-51.73-27.73-51.73-71.62 0-47.58 37.88-73.92 85.47-73.92h66.05v66.53h-5.53c-15.25-33.27-35.12-54.53-64.68-54.53-23.1 0-36.5 12.48-36.5 30.5 0 25.42 21.72 36.5 36.03 43.9l18.03 9.7c31.4 16.63 64.2 31.87 64.2 76.68 0 48.97-38.8 73.92-95.62 73.92h-73Z" class="logo_svg__cls-2"></path><path d="M1902.89 342.78v-73.92h5.55c19.4 38.35 38.8 61.9 75.3 61.9 23.57 0 42.5-6.92 42.5-29.57s-15.7-32.8-48.05-49.88l-18.02-9.7c-19.87-10.63-51.73-27.73-51.73-71.62 0-47.58 37.88-73.92 85.47-73.92h66.05v66.53h-5.53c-15.25-33.27-35.12-54.53-64.68-54.53-23.1 0-36.5 12.48-36.5 30.5 0 25.42 21.72 36.5 36.03 43.9l18.03 9.7c31.4 16.63 64.2 31.87 64.2 76.68 0 48.97-38.8 73.92-95.62 73.92h-73Z" class="logo_svg__cls-1"></path><path d="M929.93 284.57c-18.93 31.88-47.58 63.76-99.32 63.76-69.3 0-105.33-56.37-105.33-122.43 0-73.45 48.05-130.73 116.42-130.73 58.22 0 91.47 39.73 87.78 101.63h-138.6c0 71.6 20.78 115.5 70.68 115.5 26.8 0 46.2-16.18 60.05-32.8zM791.34 182.93h80.83c3.7-49.43-3.23-75.77-32.33-75.77-31.88 0-46.2 34.65-48.5 75.77M1111.17 102.42l-20.02 55.57h-4.62c-12.02-13.38-25.87-18.47-37.88-18.47-9.7 0-18.93 3.23-28.65 12v191.26h-64.67V145.05c0-29.57-7.85-37.88-23.57-43.42v-5.55h88.23v42.5c19.42-26.78 41.58-43.42 65.61-43.42 6 0 18.29 2.04 25.56 7.25Z" class="logo_svg__cls-2"></path><path d="m2500 102.42-20.02 55.57h-4.62c-12.02-13.38-25.87-18.47-37.88-18.47-9.7 0-18.93 3.23-28.65 12v191.26h-64.67V145.05c0-29.57-7.85-37.88-23.57-43.42v-5.55h88.23v42.5c19.42-26.78 41.58-43.42 65.61-43.42 6 0 18.29 2.04 25.56 7.25ZM1549.08 342.78h-62.83V314.6c-16.17 19.87-40.65 33.73-69.3 33.73-51.28 0-89.62-47.13-89.62-119.2 0-84.08 50.82-133.97 119.18-133.97 14.33 0 26.8 2.77 37.88 6.93V48.96c0-29.57-7.85-37.88-23.55-43.42V0h88.23v342.78Zm-64.69-42.03V172.78c0-42.05-11.55-65.61-38.8-65.61-37.42 0-49.9 46.67-49.9 103.48 0 61.45 13.4 107.18 50.82 107.18 14.33 0 27.27-7.38 37.88-17.08M2086.85 222.67c0-76.68 48.05-127.5 117.33-127.5s116.42 48.05 116.42 125.65-48.03 127.51-117.33 127.51-116.42-48.05-116.42-125.66m165.38-.92c0-63.3-12.93-114.58-48.97-114.58s-48.05 48.52-48.05 114.58 12.93 114.57 48.97 114.57 48.05-48.52 48.05-114.57" class="logo_svg__cls-1"></path><path d="M459.41 0h64.67v64.67h-64.67z" class="logo_svg__cls-2"></path><path d="M1816.14 342.78V145.05c0-29.57-7.85-37.88-23.57-43.42v-5.55h88.23v246.7h-64.67ZM1816.14 0h64.67v64.67h-64.67zM1726.26 96.08h54.43l-95.37 246.7h-9.4l-77.64-192.43c-13.17-31.47-20.23-46.06-36.22-48.79v-5.48h83.91l60.07 154.59 32-84.36c16.92-44.68 8.93-61.56-11.76-64.75v-5.48Z" class="logo_svg__cls-1"></path><path d="m442.28 0-72.22 239.47-31.72 103.33h-20.17v-.31L284.6 239.47l-5.7-17.09-47.12-144.6-42.5 144.6-4.93 17.09-31.57 103.33h-20.17L56.37 108.11 48.51 82.7l-7.86-23.56C28.64 21.71 18.02 7.39 0 5.55V0h92.4l73.61 231.31 49.28-164.93c5.08-15.86 3.69-33.57-6.16-46.97-6.17-8.32-13.56-12.78-23.57-13.86V0h92.4l73.77 230.84 49.28-164.47c5.08-15.86 3.69-33.57-6.17-46.97-6.16-8.32-13.55-12.78-23.56-13.86V0h70.99Z" class="logo_svg__cls-2"></path></svg></a><nav class="d" aria-label="Main"><ul><li><a href="https://www.wiseradvisor.com/financial-advisors/">Financial Advisor</a></li><li><a href="https://www.wiseradvisor.com/retirement/">Retirement</a></li><li><a href="https://www.wiseradvisor.com/investing/">Investing</a></li><li><a href="https://www.wiseradvisor.com/blog/">Blog</a></li><li><a href="https://www.wiseradvisor.com/contact-us/">Contact</a></li></ul></nav><details><summary>Menu</summary><nav aria-label="Main menu"><ul><li><a href="https://www.wiseradvisor.com/financial-advisors/">Financial Advisor</a></li><li><a href="https://www.wiseradvisor.com/retirement/">Retirement</a></li><li><a href="https://www.wiseradvisor.com/investing/">Investing</a></li><li><a href="https://www.wiseradvisor.com/blog/">Blog</a></li><li><a href="https://www.wiseradvisor.com/contact-us/">Contact</a></li></ul></nav></details></div></header><main id="main"><div class="CalculatorHub_hub"><nav aria-label="Breadcrumb" class="CalculatorHub_crumbs"><ol><li><a href="https://www.wiseradvisor.com/">Home</a></li><li aria-current="page">Calculators</li></ol></nav><div class="CalculatorHub_banner"><h1>Retirement and savings calculators</h1><p>Pick a question. Enter a few numbers and get a plain answer, free.</p><nav aria-label="Calculator topics"><ul><li><a href="#planning">Planning for retirement</a></li><li><a href="#living">Living in retirement</a></li><li><a href="#saving">Saving and investing</a></li><li><a href="#accounts">401(k) and college accounts</a></li></ul></nav></div><section aria-labelledby="start"><h2 id="start" class="CalculatorHub_title">Start here</h2><ul class="CalculatorHub_grid"><li class="CalculatorHub_featured"><picture><source media="(max-width: 1023px)" srcSet="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="/><img src="https://www.wiseradvisor.com/_next/image/?url=%2Fimages%2Fcalculators%2Fneed-for-retirement.png&amp;w=828&amp;q=75" class="CalculatorHub_photo" alt="" width="640" height="320"/></picture><h3 class="CalculatorHub_cardTitle"><a href="calculator.html" data-event="calculator_card_click" data-props="{&quot;calculator&quot;:&quot;how-much-do-you-need-for-retirement-6&quot;,&quot;placement&quot;:&quot;featured&quot;,&quot;position&quot;:1}">How much do you need to retire?</a></h3><p>Get a savings target based on your age, income and plans.</p></li><li class="CalculatorHub_featured"><picture><source media="(max-width: 1023px)" srcSet="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="/><img src="https://www.wiseradvisor.com/_next/image/?url=%2Fimages%2Fcalculators%2Fretirement-savings-sufficient.png&amp;w=828&amp;q=75" class="CalculatorHub_photo" alt="" width="640" height="320"/></picture><h3 class="CalculatorHub_cardTitle"><a href="on-track.html" data-event="calculator_card_click" data-props="{&quot;calculator&quot;:&quot;are-my-current-retirement-savings-sufficient-3&quot;,&quot;placement&quot;:&quot;featured&quot;,&quot;position&quot;:2}">Are you on track to retire?</a></h3><p>Compare what you are saving now with what you may need.</p></li><li class="CalculatorHub_featured"><picture><source media="(max-width: 1023px)" srcSet="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="/><img src="https://www.wiseradvisor.com/_next/image/?url=%2Fimages%2Fcalculators%2FRoth-401-vs-Traditional-401.png&amp;w=828&amp;q=75" class="CalculatorHub_photo" alt="" width="640" height="320"/></picture><h3 class="CalculatorHub_cardTitle"><a href="roth.html" data-event="calculator_card_click" data-props="{&quot;calculator&quot;:&quot;compare-a-roth-401(k)-to-a-traditional-401(k)-1&quot;,&quot;placement&quot;:&quot;featured&quot;,&quot;position&quot;:3}">Roth or traditional 401(k)?</a></h3><p>Compare what each one may leave you after tax.</p></li></ul></section><section aria-labelledby="planning"><h2 id="planning" class="CalculatorHub_title">Planning for retirement</h2><p class="CalculatorHub_intro">For people still working and saving.</p><ul class="CalculatorHub_grid "><li class="CalculatorHub_card"><h3 class="CalculatorHub_cardTitle"><a href="calculator.html" data-event="calculator_card_click" data-props="{&quot;calculator&quot;:&quot;how-much-do-you-need-for-retirement-6&quot;,&quot;placement&quot;:&quot;planning&quot;,&quot;position&quot;:1}">How much do you need to retire?</a></h3><p>Get a savings target based on your age, income and plans.</p></li><li class="CalculatorHub_card"><h3 class="CalculatorHub_cardTitle"><a href="on-track.html" data-event="calculator_card_click" data-props="{&quot;calculator&quot;:&quot;are-my-current-retirement-savings-sufficient-3&quot;,&quot;placement&quot;:&quot;planning&quot;,&quot;position&quot;:2}">Are you on track to retire?</a></h3><p>Compare what you are saving now with what you may need.</p></li><li class="CalculatorHub_card"><h3 class="CalculatorHub_cardTitle"><a href="start-saving.html" data-event="calculator_card_click" data-props="{&quot;calculator&quot;:&quot;when-should-i-begin-saving-for-retirement-4&quot;,&quot;placement&quot;:&quot;planning&quot;,&quot;position&quot;:3}">When should you start saving for retirement?</a></h3><p>See what waiting a few years could cost.</p></li></ul></section><section aria-labelledby="living"><h2 id="living" class="CalculatorHub_title">Living in retirement</h2><p class="CalculatorHub_intro">For people close to retiring, or already retired.</p><ul class="CalculatorHub_grid CalculatorHub_pairs"><li class="CalculatorHub_card"><h3 class="CalculatorHub_cardTitle"><a href="savings-last.html" data-event="calculator_card_click" data-props="{&quot;calculator&quot;:&quot;are-my-retirement-savings-sufficient&quot;,&quot;placement&quot;:&quot;living&quot;,&quot;position&quot;:1}">How long will your savings last?</a></h3><p>Estimate how many years your money may cover.</p></li><li class="CalculatorHub_card"><h3 class="CalculatorHub_cardTitle"><a href="retirement-expenses.html" data-event="calculator_card_click" data-props="{&quot;calculator&quot;:&quot;retirement-expenses-calculator&quot;,&quot;placement&quot;:&quot;living&quot;,&quot;position&quot;:2}">Will your income cover your expenses?</a></h3><p>Compare retirement income with your monthly costs.</p></li><li class="CalculatorHub_card"><h3 class="CalculatorHub_cardTitle"><a href="budget.html" data-event="calculator_card_click" data-props="{&quot;calculator&quot;:&quot;how-will-retirement-impact-my-living-expenses-2&quot;,&quot;placement&quot;:&quot;living&quot;,&quot;position&quot;:3}">How will your budget change?</a></h3><p>Compare your cost of living now and in retirement.</p></li><li class="CalculatorHub_card"><h3 class="CalculatorHub_cardTitle"><a href="income-later.html" data-event="calculator_card_click" data-props="{&quot;calculator&quot;:&quot;how-does-inflation-impact-my-retirement-income-needs-9&quot;,&quot;placement&quot;:&quot;living&quot;,&quot;position&quot;:4}">How much income will you need later?</a></h3><p>See how rising prices change the income you will need.</p></li></ul></section><section aria-labelledby="saving"><h2 id="saving" class="CalculatorHub_title">Saving and investing</h2><p class="CalculatorHub_intro">For any goal, not only retirement.</p><ul class="CalculatorHub_grid CalculatorHub_pairs"><li class="CalculatorHub_card"><h3 class="CalculatorHub_cardTitle"><a href="monthly-saving.html" data-event="calculator_card_click" data-props="{&quot;calculator&quot;:&quot;savings-goal-calculator-how-much-should-you-be-saving-7&quot;,&quot;placement&quot;:&quot;saving&quot;,&quot;position&quot;:1}">How much should you save each month?</a></h3><p>Work back from a goal and a date to a monthly amount.</p></li><li class="CalculatorHub_card"><h3 class="CalculatorHub_cardTitle"><a href="goal.html" data-event="calculator_card_click" data-props="{&quot;calculator&quot;:&quot;savings-goal-calculator-how-long-will-it-take-you-8&quot;,&quot;placement&quot;:&quot;saving&quot;,&quot;position&quot;:2}">How long until you reach your goal?</a></h3><p>See how long it may take with what you save each month.</p></li><li class="CalculatorHub_card"><h3 class="CalculatorHub_cardTitle"><a href="investment-return.html" data-event="calculator_card_click" data-props="{&quot;calculator&quot;:&quot;investment-return-calculator-how-do-taxes-and-inflation-affect-you-5&quot;,&quot;placement&quot;:&quot;saving&quot;,&quot;position&quot;:3}">What is your return after tax and inflation?</a></h3><p>See what an investment may really earn you.</p></li><li class="CalculatorHub_card"><h3 class="CalculatorHub_cardTitle"><a href="inflation.html" data-event="calculator_card_click" data-props="{&quot;calculator&quot;:&quot;inflation-calculator&quot;,&quot;placement&quot;:&quot;saving&quot;,&quot;position&quot;:4}">What will your money be worth later?</a></h3><p>See how inflation changes what a dollar buys.</p></li></ul></section><section aria-labelledby="accounts"><h2 id="accounts" class="CalculatorHub_title">401(k) and college accounts</h2><p class="CalculatorHub_intro">For choosing and using a specific account.</p><ul class="CalculatorHub_grid CalculatorHub_pairs"><li class="CalculatorHub_card"><h3 class="CalculatorHub_cardTitle"><a href="roth.html" data-event="calculator_card_click" data-props="{&quot;calculator&quot;:&quot;compare-a-roth-401(k)-to-a-traditional-401(k)-1&quot;,&quot;placement&quot;:&quot;accounts&quot;,&quot;position&quot;:1}">Roth or traditional 401(k)?</a></h3><p>Compare what each one may leave you after tax.</p></li><li class="CalculatorHub_card"><h3 class="CalculatorHub_cardTitle"><a href="529.html" data-event="calculator_card_click" data-props="{&quot;calculator&quot;:&quot;529-plan-calculator-find-out-how-much-more-you-can-accumulate&quot;,&quot;placement&quot;:&quot;accounts&quot;,&quot;position&quot;:2}">How much could a 529 plan grow?</a></h3><p>See how college savings may grow and what they could cover.</p></li></ul></section><section aria-labelledby="advisor" class="CalculatorHub_advisor"><div><h2 id="advisor">Want help with the numbers?</h2><p>Compare vetted financial advisors in your area. No match fee and no obligation to hire.</p></div><a href="https://www.wiseradvisor.com/financial-advisors/" class="CalculatorHub_button" data-event="advisor_cta_click" data-props="{&quot;placement&quot;:&quot;calculator_hub&quot;}">Find an advisor</a></section><section aria-labelledby="questions"><h2 id="questions" class="CalculatorHub_title">Common questions</h2><div class="CalculatorHub_faqs"><details><summary><h3>Which calculator should you use first?</h3></summary><p>Start with &quot;How much do you need to retire?&quot; It gives you a target. Then use &quot;Are you on track to retire?&quot; to compare that target with what you are saving now.</p></details><details><summary><h3>What should you have ready?</h3></summary><p>Your age, yearly income, current savings and what you save each month are enough for most of these calculators. Rounded figures are fine for a first try.</p></details><details><summary><h3>How accurate are the results?</h3></summary><p>They are estimates. They depend on the figures you enter and on assumptions about returns, inflation and taxes, which can all turn out differently.</p></details><details><summary><h3>What rate of return should you use?</h3></summary><p>No single rate is right for everyone. Try a lower rate and a higher one, then compare. If the plan only works at the higher rate, it depends on strong markets.</p></details><details><summary><h3>Do you have to speak to an advisor?</h3></summary><p>No. You can use every calculator on its own. Matching with an advisor is optional.</p></details></div></section><section aria-labelledby="reading"><h2 id="reading" class="CalculatorHub_title">Read before you decide</h2><ul class="CalculatorHub_reading"><li><a href="https://www.wiseradvisor.com/blog/retirement-planning/how-much-to-save-for-retirement-by-age/">How much to save for retirement by age</a></li><li><a href="https://www.wiseradvisor.com/blog/retirement-planning/10-expenses-to-include-in-your-retirement-budget/">10 expenses to include in your retirement budget</a></li><li><a href="https://www.wiseradvisor.com/blog/retirement-planning/how-to-protect-your-retirement-savings-from-inflation/">How to protect your retirement savings from inflation</a></li><li><a href="https://www.wiseradvisor.com/blog/retirement-planning/things-to-consider-when-deciding-between-roth-or-traditional-retirement-accounts/">Choosing between Roth and traditional accounts</a></li><li><a href="https://www.wiseradvisor.com/blog/education-planning/529-plan-everything-you-need-to-know/">529 plans: everything you need to know</a></li></ul><p class="CalculatorHub_note">Calculator results are estimates for education. They are not financial, tax or legal advice.</p></section></div>
+</main><div class="zip"><form><label>ZIP code<input inputmode="numeric" autocomplete="postal-code" maxlength="5"></label><button>Find an Advisor</button></form></div><footer class="ft"><div class="x"><ul><li><a href="https://www.wiseradvisor.com/">Home</a></li><li><a href="https://www.wiseradvisor.com/about-us/#faq_section">FAQs</a></li><li><a href="https://www.wiseradvisor.com/privacy/">Privacy Policy</a></li><li><a href="https://www.wiseradvisor.com/terms/">Terms &amp; Conditions</a></li><li><a href="https://www.wiseradvisor.com/disclosure/">Disclosure</a></li></ul><p>WiserAdvisor is a wholly-owned brand of the Respond.com Inc. ("Respond") family. Full disclosure text stays as on the live site.</p><div class="so"><a href="https://x.com/wiseradvisor" aria-label="WiserAdvisor on X"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 22" class="size-4 md:size-6"><path fill="#EAECF0" d="M18.9 0h3.68l-8.04 9.318L24 22h-7.406l-5.804-7.69L4.155 22H.471l8.6-9.97L0 .002h7.594l5.24 7.027zm-1.294 19.767h2.04L6.48 2.117H4.293z"></path></svg></a><a href="https://www.facebook.com/wiseradvisor" aria-label="WiserAdvisor on Facebook"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 14 24" class="size-4 md:size-6"><path fill="#EAECF0" d="M10.103 0a6.54 6.54 0 0 0-4.51 1.781C4.396 2.922 3.724 4.47 3.724 6.082v3.386H.31a.303.303 0 0 0-.31.296v4.472c0 .163.138.295.31.295h3.414v9.173c0 .163.138.296.31.296h4.69c.171 0 .31-.131.31-.296v-9.173h3.445a.31.31 0 0 0 .3-.223l1.173-4.471a.28.28 0 0 0-.056-.254.323.323 0 0 0-.245-.114H9.034V6.081q0-.203.082-.39c.054-.123.132-.236.232-.33.099-.095.217-.17.346-.221.13-.052.27-.078.41-.078h3.586c.17 0 .31-.131.31-.296V.296A.303.303 0 0 0 13.69 0z"></path></svg></a><a href="https://www.linkedin.com/company/wiseradvisor" aria-label="WiserAdvisor on LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 22 22" class="h-[14px] w-[15px] md:h-[20.6px] md:w-[22px]"><path fill="#EAECF0" fill-rule="evenodd" d="M11.701 6.595v2.333a5.14 5.14 0 0 1 4.521-2.316c4.751 0 5.778 2.97 5.778 6.834v7.867h-4.4v-6.974c0-1.664-.335-3.804-2.926-3.804-2.512 0-2.941 1.811-2.941 3.68v7.098H7.347V6.595zm-7.3-3.7a2.21 2.21 0 0 1-1.36 2.04 2.19 2.19 0 0 1-2.396-.479A2.21 2.21 0 0 1 2.2.687a2.2 2.2 0 0 1 2.2 2.209" clip-rule="evenodd"></path><path fill="#EAECF0" d="M4.4 6.612H0v14.7h4.4z"></path></svg></a></div></div></footer><script>document.addEventListener('click',e=>{const a=e.target.closest('[data-event]');if(a){(window.dataLayer=window.dataLayer||[]).push({event:a.dataset.event,...JSON.parse(a.dataset.props)})}});document.querySelectorAll('img').forEach(i=>{const h=()=>i.parentElement.remove();i.complete&&!i.naturalWidth&&i.currentSrc?h():i.addEventListener('error',h)});document.querySelector('.zip form').addEventListener('submit',e=>e.preventDefault())</script><p style="margin:0;padding:12px 16px;text-align:center;font:14px/1.5 Inter,Arial,sans-serif;color:#1f2937;background:#fff">Test version for review. This is not the live WiserAdvisor site.</p></body></html>
